@@ -1,0 +1,5 @@
+.build/
+dist/
+hid-dump.txt
+.DS_Store
+*.zip
